@@ -67,7 +67,7 @@
   ✨ “tugas kami hanya menjadi orang baik, bukan terlihat seperti orang.” ✨
 </p>
 <p align="center">
-  ✨ “sebaik baik manusia adalah manusia yang bermanfaat bagi orang baik” ✨
+  ✨ “sebaik baik manusia adalah manusia yang bermanfaat bagi orang lain” ✨
 </p>
 
 
